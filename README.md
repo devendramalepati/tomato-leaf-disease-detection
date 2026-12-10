@@ -95,10 +95,9 @@ This prints validation accuracy, a classification report, and a confusion matrix
 
 ## Results
 
-Fill in after training:
-
-- Validation accuracy:
-- Validation loss:
+- Validation accuracy: 0.829 (82.9%)
+- Validation loss: 0.6003
+- Trained for 10 epochs on 10,000 train images, tested on 1,000 val images.
 
 ## Project Status
 
