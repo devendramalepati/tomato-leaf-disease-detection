@@ -25,11 +25,13 @@ def load_data():
         batch_size=batch_size
     )
 
+    class_names = train_data.class_names
+
     rescale = layers.Rescaling(1.0 / 255)
     train_data = train_data.map(lambda x, y: (rescale(x), y))
     val_data = val_data.map(lambda x, y: (rescale(x), y))
 
-    return train_data, val_data, train_data.class_names
+    return train_data, val_data, class_names
 
 
 def build_model():
