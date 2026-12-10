@@ -24,7 +24,7 @@ class_names = [
 def predict_image(img_path):
     model = tf.keras.models.load_model(model_path)
 
-    img = image.load_img(img_path, target_size=(128, 128))
+    img = image.load_img(img_path, target_size=(128, 128), color_mode="rgb")
     img_array = image.img_to_array(img)
     img_array = img_array / 255.0
     img_array = np.expand_dims(img_array, axis=0)

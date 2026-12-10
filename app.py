@@ -30,6 +30,7 @@ uploaded_file = st.file_uploader("Choose a leaf image", type=["jpg", "jpeg", "pn
 
 if uploaded_file is not None:
     img = Image.open(uploaded_file)
+    img = img.convert("RGB")
     st.image(img, caption="Uploaded leaf", use_column_width=True)
 
     if st.button("Predict"):
